@@ -1,13 +1,59 @@
 [
   {
-    "id": "abc",
-    "nome": "ABC",
-    "estado": "RN",
-    "regiao": "Nordeste",
+    "id": "humaita",
+    "nome": "Humaitá",
+    "estado": "AC",
+    "regiao": "Norte",
     "divisao": "Série D",
-    "fundacao": 1915,
-    "titulosEstaduais": 55,
-    "titulosNacionais": 1,
+    "fundacao": 2015,
+    "titulosEstaduais": 1,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Verde"
+    ]
+  },
+  {
+    "id": "independencia",
+    "nome": "Independência",
+    "estado": "AC",
+    "regiao": "Norte",
+    "divisao": "Sem divisão",
+    "fundacao": 1946,
+    "titulosEstaduais": 13,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Verde",
+      "Branco"
+    ]
+  },
+  {
+    "id": "rio-branco-ac",
+    "nome": "Rio Branco-AC",
+    "estado": "AC",
+    "regiao": "Norte",
+    "divisao": "Série D",
+    "fundacao": 1919,
+    "titulosEstaduais": 49,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "asa",
+    "nome": "ASA",
+    "estado": "AL",
+    "regiao": "Nordeste",
+    "divisao": "Série C",
+    "fundacao": 1952,
+    "titulosEstaduais": 7,
+    "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
       "Preto",
@@ -15,14 +61,29 @@
     ]
   },
   {
-    "id": "agua-santa",
-    "nome": "Água Santa",
-    "estado": "SP",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1981,
-    "titulosEstaduais": 0,
+    "id": "crb",
+    "nome": "CRB",
+    "estado": "AL",
+    "regiao": "Nordeste",
+    "divisao": "Série B",
+    "fundacao": 1912,
+    "titulosEstaduais": 45,
     "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "csa",
+    "nome": "CSA",
+    "estado": "AL",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1913,
+    "titulosEstaduais": 40,
+    "titulosNacionais": 1,
     "titulosInternacionais": 0,
     "cores": [
       "Azul",
@@ -30,48 +91,18 @@
     ]
   },
   {
-    "id": "aguia-de-maraba",
-    "nome": "Águia de Marabá",
-    "estado": "PA",
-    "regiao": "Norte",
-    "divisao": "Série D",
-    "fundacao": 1982,
+    "id": "cse",
+    "nome": "CSE",
+    "estado": "AL",
+    "regiao": "Nordeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1947,
     "titulosEstaduais": 2,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
-      "Branco",
-      "Vermelho",
-      "Azul"
-    ]
-  },
-  {
-    "id": "alagoinhas-ac",
-    "nome": "Alagoinhas AC",
-    "estado": "BA",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1970,
-    "titulosEstaduais": 3,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Preto"
-    ]
-  },
-  {
-    "id": "altos",
-    "nome": "Altos",
-    "estado": "PI",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 2013,
-    "titulosEstaduais": 5,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
       "Verde",
+      "Vermelho",
       "Branco"
     ]
   },
@@ -82,7 +113,7 @@
     "regiao": "Norte",
     "divisao": "Série C",
     "fundacao": 2019,
-    "titulosEstaduais": 3,
+    "titulosEstaduais": 2,
     "titulosNacionais": 1,
     "titulosInternacionais": 0,
     "cores": [
@@ -91,14 +122,30 @@
     ]
   },
   {
-    "id": "america-mg",
-    "nome": "América-MG",
-    "estado": "MG",
-    "regiao": "Sudeste",
-    "divisao": "Série B",
-    "fundacao": 1912,
-    "titulosEstaduais": 16,
-    "titulosNacionais": 3,
+    "id": "manauara",
+    "nome": "Manauara",
+    "estado": "AM",
+    "regiao": "Norte",
+    "divisao": "Série D",
+    "fundacao": 2020,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Laranja",
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "manaus",
+    "nome": "Manaus",
+    "estado": "AM",
+    "regiao": "Norte",
+    "divisao": "Série D",
+    "fundacao": 2013,
+    "titulosEstaduais": 7,
+    "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
       "Verde",
@@ -107,154 +154,48 @@
     ]
   },
   {
-    "id": "america-rj",
-    "nome": "América-RJ",
-    "estado": "RJ",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1904,
-    "titulosEstaduais": 10,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "america-rn",
-    "nome": "América-RN",
-    "estado": "RN",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1915,
-    "titulosEstaduais": 39,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "anapolis",
-    "nome": "Anápolis",
-    "estado": "GO",
-    "regiao": "Centro-Oeste",
+    "id": "nacional-am",
+    "nome": "Nacional-AM",
+    "estado": "AM",
+    "regiao": "Norte",
     "divisao": "Série C",
-    "fundacao": 1946,
-    "titulosEstaduais": 3,
+    "fundacao": 1913,
+    "titulosEstaduais": 44,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
-      "Preto",
-      "Branco",
-      "Vermelho"
+      "Azul",
+      "Branco"
     ]
   },
   {
-    "id": "aparecidense",
-    "nome": "Aparecidense",
-    "estado": "GO",
-    "regiao": "Centro-Oeste",
-    "divisao": "Série D",
-    "fundacao": 1985,
-    "titulosEstaduais": 1,
-    "titulosNacionais": 1,
+    "id": "macapa",
+    "nome": "Macapá",
+    "estado": "AP",
+    "regiao": "Norte",
+    "divisao": "Sem divisão",
+    "fundacao": 1944,
+    "titulosEstaduais": 16,
+    "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
       "Azul",
-      "Amarelo"
+      "Branco"
     ]
   },
   {
-    "id": "asa",
-    "nome": "ASA",
-    "estado": "AL",
+    "id": "alagoinhas-ac",
+    "nome": "Alagoinhas AC",
+    "estado": "BA",
     "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1952,
-    "titulosEstaduais": 6,
+    "divisao": "Sem divisão",
+    "fundacao": 1970,
+    "titulosEstaduais": 2,
     "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "athletic",
-    "nome": "Athletic",
-    "estado": "MG",
-    "regiao": "Sudeste",
-    "divisao": "Série B",
-    "fundacao": 1909,
-    "titulosEstaduais": 0,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "athletico-pr",
-    "nome": "Athletico-PR",
-    "estado": "PR",
-    "regiao": "Sul",
-    "divisao": "Série A",
-    "fundacao": 1924,
-    "titulosEstaduais": 27,
-    "titulosNacionais": 3,
-    "titulosInternacionais": 3,
-    "cores": [
-      "Vermelho",
-      "Preto"
-    ]
-  },
-  {
-    "id": "atletico-go",
-    "nome": "Atlético-GO",
-    "estado": "GO",
-    "regiao": "Centro-Oeste",
-    "divisao": "Série B",
-    "fundacao": 1937,
-    "titulosEstaduais": 19,
-    "titulosNacionais": 3,
     "titulosInternacionais": 0,
     "cores": [
       "Vermelho",
       "Preto"
-    ]
-  },
-  {
-    "id": "atletico-mg",
-    "nome": "Atlético-MG",
-    "estado": "MG",
-    "regiao": "Sudeste",
-    "divisao": "Série A",
-    "fundacao": 1908,
-    "titulosEstaduais": 50,
-    "titulosNacionais": 8,
-    "titulosInternacionais": 4,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "avai",
-    "nome": "Avaí",
-    "estado": "SC",
-    "regiao": "Sul",
-    "divisao": "Série B",
-    "fundacao": 1923,
-    "titulosEstaduais": 19,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
     ]
   },
   {
@@ -280,7 +221,7 @@
     "regiao": "Nordeste",
     "divisao": "Sem divisão",
     "fundacao": 1937,
-    "titulosEstaduais": 4,
+    "titulosEstaduais": 1,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
@@ -290,188 +231,49 @@
     ]
   },
   {
-    "id": "bangu",
-    "nome": "Bangu",
-    "estado": "RJ",
-    "regiao": "Sudeste",
-    "divisao": "Sem divisão",
-    "fundacao": 1904,
-    "titulosEstaduais": 4,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "barra",
-    "nome": "Barra",
-    "estado": "SC",
-    "regiao": "Sul",
-    "divisao": "Série C",
-    "fundacao": 2013,
-    "titulosEstaduais": 3,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "botafogo",
-    "nome": "Botafogo",
-    "estado": "RJ",
-    "regiao": "Sudeste",
-    "divisao": "Série A",
-    "fundacao": 1904,
-    "titulosEstaduais": 21,
-    "titulosNacionais": 5,
-    "titulosInternacionais": 2,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "botafogo-pb",
-    "nome": "Botafogo-PB",
-    "estado": "PB",
+    "id": "jacuipense",
+    "nome": "Jacuipense",
+    "estado": "BA",
     "regiao": "Nordeste",
-    "divisao": "Série C",
-    "fundacao": 1931,
-    "titulosEstaduais": 31,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "botafogo-sp",
-    "nome": "Botafogo-SP",
-    "estado": "SP",
-    "regiao": "Sudeste",
-    "divisao": "Série B",
-    "fundacao": 1918,
-    "titulosEstaduais": 2,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco",
-      "Preto"
-    ]
-  },
-  {
-    "id": "brasilia",
-    "nome": "Brasília",
-    "estado": "DF",
-    "regiao": "Centro-Oeste",
-    "divisao": "Sem divisão",
-    "fundacao": 1975,
-    "titulosEstaduais": 10,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "brasiliense",
-    "nome": "Brasiliense",
-    "estado": "DF",
-    "regiao": "Centro-Oeste",
     "divisao": "Série D",
-    "fundacao": 2000,
-    "titulosEstaduais": 12,
-    "titulosNacionais": 2,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Amarelo",
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
-    "id": "brusque",
-    "nome": "Brusque",
-    "estado": "SC",
-    "regiao": "Sul",
-    "divisao": "Série C",
-    "fundacao": 1987,
-    "titulosEstaduais": 4,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Amarelo",
-      "Vermelho",
-      "Verde"
-    ]
-  },
-  {
-    "id": "campinense",
-    "nome": "Campinense",
-    "estado": "PB",
-    "regiao": "Nordeste",
-    "divisao": "Sem divisão",
-    "fundacao": 1915,
-    "titulosEstaduais": 22,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Preto"
-    ]
-  },
-  {
-    "id": "capital",
-    "nome": "Capital",
-    "estado": "DF",
-    "regiao": "Centro-Oeste",
-    "divisao": "Série D",
-    "fundacao": 2005,
-    "titulosEstaduais": 2,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "cascavel",
-    "nome": "Cascavel",
-    "estado": "PR",
-    "regiao": "Sul",
-    "divisao": "Série D",
-    "fundacao": 2008,
-    "titulosEstaduais": 2,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Amarelo",
-      "Preto"
-    ]
-  },
-  {
-    "id": "caxias",
-    "nome": "Caxias",
-    "estado": "RS",
-    "regiao": "Sul",
-    "divisao": "Série C",
-    "fundacao": 1935,
-    "titulosEstaduais": 3,
+    "fundacao": 1965,
+    "titulosEstaduais": 0,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
       "Grená",
-      "Azul",
       "Branco"
+    ]
+  },
+  {
+    "id": "juazeirense",
+    "nome": "Juazeirense",
+    "estado": "BA",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 2006,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Amarelo",
+      "Verde"
+    ]
+  },
+  {
+    "id": "vitoria",
+    "nome": "Vitória",
+    "estado": "BA",
+    "regiao": "Nordeste",
+    "divisao": "Série A",
+    "fundacao": 1899,
+    "titulosEstaduais": 30,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Preto"
     ]
   },
   {
@@ -486,234 +288,6 @@
     "titulosInternacionais": 0,
     "cores": [
       "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "ceilandia",
-    "nome": "Ceilândia",
-    "estado": "DF",
-    "regiao": "Centro-Oeste",
-    "divisao": "Série D",
-    "fundacao": 1978,
-    "titulosEstaduais": 4,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "central",
-    "nome": "Central",
-    "estado": "PE",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1919,
-    "titulosEstaduais": 2,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "chapecoense",
-    "nome": "Chapecoense",
-    "estado": "SC",
-    "regiao": "Sul",
-    "divisao": "Série A",
-    "fundacao": 1973,
-    "titulosEstaduais": 7,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 1,
-    "cores": [
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
-    "id": "cianorte",
-    "nome": "Cianorte",
-    "estado": "PR",
-    "regiao": "Sul",
-    "divisao": "Série D",
-    "fundacao": 2002,
-    "titulosEstaduais": 2,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "confianca",
-    "nome": "Confiança",
-    "estado": "SE",
-    "regiao": "Nordeste",
-    "divisao": "Série C",
-    "fundacao": 1936,
-    "titulosEstaduais": 24,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "corinthians",
-    "nome": "Corinthians",
-    "estado": "SP",
-    "regiao": "Sudeste",
-    "divisao": "Série A",
-    "fundacao": 1910,
-    "titulosEstaduais": 31,
-    "titulosNacionais": 14,
-    "titulosInternacionais": 4,
-    "cores": [
-      "Branco",
-      "Preto"
-    ]
-  },
-  {
-    "id": "coritiba",
-    "nome": "Coritiba",
-    "estado": "PR",
-    "regiao": "Sul",
-    "divisao": "Série A",
-    "fundacao": 1909,
-    "titulosEstaduais": 39,
-    "titulosNacionais": 4,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
-    "id": "crb",
-    "nome": "CRB",
-    "estado": "AL",
-    "regiao": "Nordeste",
-    "divisao": "Série B",
-    "fundacao": 1912,
-    "titulosEstaduais": 36,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "criciuma",
-    "nome": "Criciúma",
-    "estado": "SC",
-    "regiao": "Sul",
-    "divisao": "Série B",
-    "fundacao": 1947,
-    "titulosEstaduais": 13,
-    "titulosNacionais": 3,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Amarelo",
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "cruzeiro",
-    "nome": "Cruzeiro",
-    "estado": "MG",
-    "regiao": "Sudeste",
-    "divisao": "Série A",
-    "fundacao": 1921,
-    "titulosEstaduais": 39,
-    "titulosNacionais": 12,
-    "titulosInternacionais": 7,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "csa",
-    "nome": "CSA",
-    "estado": "AL",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1913,
-    "titulosEstaduais": 42,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "cse",
-    "nome": "CSE",
-    "estado": "AL",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1947,
-    "titulosEstaduais": 2,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Verde",
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "cuiaba",
-    "nome": "Cuiabá",
-    "estado": "MT",
-    "regiao": "Centro-Oeste",
-    "divisao": "Série B",
-    "fundacao": 2001,
-    "titulosEstaduais": 13,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Verde",
-      "Amarelo"
-    ]
-  },
-  {
-    "id": "desportiva-ferroviaria",
-    "nome": "Desportiva Ferroviária",
-    "estado": "ES",
-    "regiao": "Sudeste",
-    "divisao": "Sem divisão",
-    "fundacao": 1963,
-    "titulosEstaduais": 20,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Grená",
-      "Branco"
-    ]
-  },
-  {
-    "id": "ferroviaria",
-    "nome": "Ferroviária",
-    "estado": "SP",
-    "regiao": "Sudeste",
-    "divisao": "Série C",
-    "fundacao": 1950,
-    "titulosEstaduais": 3,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Grená",
       "Branco"
     ]
   },
@@ -734,51 +308,6 @@
     ]
   },
   {
-    "id": "figueirense",
-    "nome": "Figueirense",
-    "estado": "SC",
-    "regiao": "Sul",
-    "divisao": "Série C",
-    "fundacao": 1921,
-    "titulosEstaduais": 18,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "flamengo",
-    "nome": "Flamengo",
-    "estado": "RJ",
-    "regiao": "Sudeste",
-    "divisao": "Série A",
-    "fundacao": 1895,
-    "titulosEstaduais": 40,
-    "titulosNacionais": 18,
-    "titulosInternacionais": 8,
-    "cores": [
-      "Vermelho",
-      "Preto"
-    ]
-  },
-  {
-    "id": "flamengo-pi",
-    "nome": "Flamengo-PI",
-    "estado": "PI",
-    "regiao": "Nordeste",
-    "divisao": "Sem divisão",
-    "fundacao": 1937,
-    "titulosEstaduais": 17,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Preto"
-    ]
-  },
-  {
     "id": "floresta",
     "nome": "Floresta",
     "estado": "CE",
@@ -794,27 +323,11 @@
     ]
   },
   {
-    "id": "fluminense",
-    "nome": "Fluminense",
-    "estado": "RJ",
-    "regiao": "Sudeste",
-    "divisao": "Série A",
-    "fundacao": 1902,
-    "titulosEstaduais": 33,
-    "titulosNacionais": 6,
-    "titulosInternacionais": 3,
-    "cores": [
-      "Grená",
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
     "id": "fortaleza",
     "nome": "Fortaleza",
     "estado": "CE",
     "regiao": "Nordeste",
-    "divisao": "Série B",
+    "divisao": "Série A",
     "fundacao": 1918,
     "titulosEstaduais": 47,
     "titulosNacionais": 1,
@@ -826,11 +339,73 @@
     ]
   },
   {
+    "id": "brasilia",
+    "nome": "Brasília",
+    "estado": "DF",
+    "regiao": "Centro-Oeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1975,
+    "titulosEstaduais": 8,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "brasiliense",
+    "nome": "Brasiliense",
+    "estado": "DF",
+    "regiao": "Centro-Oeste",
+    "divisao": "Série D",
+    "fundacao": 2000,
+    "titulosEstaduais": 11,
+    "titulosNacionais": 2,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Amarelo",
+      "Verde",
+      "Branco"
+    ]
+  },
+  {
+    "id": "capital",
+    "nome": "Capital",
+    "estado": "DF",
+    "regiao": "Centro-Oeste",
+    "divisao": "Série D",
+    "fundacao": 2005,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "ceilandia",
+    "nome": "Ceilândia",
+    "estado": "DF",
+    "regiao": "Centro-Oeste",
+    "divisao": "Série D",
+    "fundacao": 1978,
+    "titulosEstaduais": 3,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
     "id": "gama",
     "nome": "Gama",
     "estado": "DF",
     "regiao": "Centro-Oeste",
-    "divisao": "Série D",
+    "divisao": "Série C",
     "fundacao": 1975,
     "titulosEstaduais": 15,
     "titulosNacionais": 1,
@@ -841,14 +416,90 @@
     ]
   },
   {
-    "id": "ge-brasil",
-    "nome": "GE Brasil",
-    "estado": "RS",
-    "regiao": "Sul",
-    "divisao": "Série D",
-    "fundacao": 1911,
-    "titulosEstaduais": 4,
+    "id": "desportiva-ferroviaria",
+    "nome": "Desportiva Ferroviária",
+    "estado": "ES",
+    "regiao": "Sudeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1963,
+    "titulosEstaduais": 18,
     "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Grená",
+      "Branco"
+    ]
+  },
+  {
+    "id": "rio-branco-es",
+    "nome": "Rio Branco-ES",
+    "estado": "ES",
+    "regiao": "Sudeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1913,
+    "titulosEstaduais": 39,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "vitoria-es",
+    "nome": "Vitória-ES",
+    "estado": "ES",
+    "regiao": "Sudeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1912,
+    "titulosEstaduais": 10,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "anapolis",
+    "nome": "Anápolis",
+    "estado": "GO",
+    "regiao": "Centro-Oeste",
+    "divisao": "Série C",
+    "fundacao": 1946,
+    "titulosEstaduais": 1,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco",
+      "Vermelho"
+    ]
+  },
+  {
+    "id": "aparecidense",
+    "nome": "Aparecidense",
+    "estado": "GO",
+    "regiao": "Centro-Oeste",
+    "divisao": "Série D",
+    "fundacao": 1985,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Amarelo"
+    ]
+  },
+  {
+    "id": "atletico-go",
+    "nome": "Atlético-GO",
+    "estado": "GO",
+    "regiao": "Centro-Oeste",
+    "divisao": "Série B",
+    "fundacao": 1937,
+    "titulosEstaduais": 18,
+    "titulosNacionais": 3,
     "titulosInternacionais": 0,
     "cores": [
       "Vermelho",
@@ -862,7 +513,7 @@
     "regiao": "Centro-Oeste",
     "divisao": "Sem divisão",
     "fundacao": 1938,
-    "titulosEstaduais": 16,
+    "titulosEstaduais": 14,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
@@ -890,9 +541,9 @@
     "nome": "Goiatuba",
     "estado": "GO",
     "regiao": "Centro-Oeste",
-    "divisao": "Série D",
+    "divisao": "Série C",
     "fundacao": 1970,
-    "titulosEstaduais": 6,
+    "titulosEstaduais": 1,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
@@ -901,45 +552,14 @@
     ]
   },
   {
-    "id": "gremio",
-    "nome": "Grêmio",
-    "estado": "RS",
-    "regiao": "Sul",
+    "id": "vila-nova",
+    "nome": "Vila Nova",
+    "estado": "GO",
+    "regiao": "Centro-Oeste",
     "divisao": "Série A",
-    "fundacao": 1903,
-    "titulosEstaduais": 44,
-    "titulosNacionais": 9,
-    "titulosInternacionais": 6,
-    "cores": [
-      "Azul",
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "guarani",
-    "nome": "Guarani",
-    "estado": "SP",
-    "regiao": "Sudeste",
-    "divisao": "Série C",
-    "fundacao": 1911,
-    "titulosEstaduais": 2,
-    "titulosNacionais": 2,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
-    "id": "guarany-de-bage",
-    "nome": "Guarany de Bagé",
-    "estado": "RS",
-    "regiao": "Sul",
-    "divisao": "Série D",
-    "fundacao": 1907,
-    "titulosEstaduais": 7,
-    "titulosNacionais": 0,
+    "fundacao": 1943,
+    "titulosEstaduais": 16,
+    "titulosNacionais": 3,
     "titulosInternacionais": 0,
     "cores": [
       "Vermelho",
@@ -947,91 +567,30 @@
     ]
   },
   {
-    "id": "humaita",
-    "nome": "Humaitá",
-    "estado": "AC",
-    "regiao": "Norte",
-    "divisao": "Série D",
-    "fundacao": 2015,
-    "titulosEstaduais": 2,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Verde"
-    ]
-  },
-  {
-    "id": "independencia",
-    "nome": "Independência",
-    "estado": "AC",
-    "regiao": "Norte",
-    "divisao": "Série D",
-    "fundacao": 1946,
-    "titulosEstaduais": 14,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
-    "id": "inter-de-limeira",
-    "nome": "Inter de Limeira",
-    "estado": "SP",
-    "regiao": "Sudeste",
-    "divisao": "Série C",
-    "fundacao": 1913,
-    "titulosEstaduais": 5,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "internacional",
-    "nome": "Internacional",
-    "estado": "RS",
-    "regiao": "Sul",
-    "divisao": "Série A",
-    "fundacao": 1909,
-    "titulosEstaduais": 46,
-    "titulosNacionais": 5,
-    "titulosInternacionais": 7,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "itabaiana",
-    "nome": "Itabaiana",
-    "estado": "SE",
+    "id": "maranhao",
+    "nome": "Maranhão",
+    "estado": "MA",
     "regiao": "Nordeste",
     "divisao": "Série C",
-    "fundacao": 1938,
-    "titulosEstaduais": 10,
+    "fundacao": 1932,
+    "titulosEstaduais": 16,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
-      "Azul",
       "Vermelho",
-      "Branco"
+      "Azul",
+      "Preto"
     ]
   },
   {
-    "id": "ituano",
-    "nome": "Ituano",
-    "estado": "SP",
-    "regiao": "Sudeste",
-    "divisao": "Série C",
-    "fundacao": 1947,
-    "titulosEstaduais": 3,
-    "titulosNacionais": 2,
+    "id": "moto-club",
+    "nome": "Moto Club",
+    "estado": "MA",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1937,
+    "titulosEstaduais": 26,
+    "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
       "Vermelho",
@@ -1039,60 +598,14 @@
     ]
   },
   {
-    "id": "jacuipense",
-    "nome": "Jacuipense",
-    "estado": "BA",
+    "id": "sampaio-correa",
+    "nome": "Sampaio Corrêa",
+    "estado": "MA",
     "regiao": "Nordeste",
     "divisao": "Série D",
-    "fundacao": 1965,
-    "titulosEstaduais": 1,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Grená",
-      "Branco"
-    ]
-  },
-  {
-    "id": "ji-parana",
-    "nome": "Ji-Paraná",
-    "estado": "RO",
-    "regiao": "Norte",
-    "divisao": "Sem divisão",
-    "fundacao": 1991,
-    "titulosEstaduais": 11,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "joinville",
-    "nome": "Joinville",
-    "estado": "SC",
-    "regiao": "Sul",
-    "divisao": "Série D",
-    "fundacao": 1976,
-    "titulosEstaduais": 15,
-    "titulosNacionais": 2,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco",
-      "Vermelho"
-    ]
-  },
-  {
-    "id": "juazeirense",
-    "nome": "Juazeirense",
-    "estado": "BA",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 2006,
-    "titulosEstaduais": 1,
-    "titulosNacionais": 0,
+    "fundacao": 1923,
+    "titulosEstaduais": 37,
+    "titulosNacionais": 3,
     "titulosInternacionais": 0,
     "cores": [
       "Vermelho",
@@ -1101,63 +614,139 @@
     ]
   },
   {
-    "id": "juventude",
-    "nome": "Juventude",
-    "estado": "RS",
-    "regiao": "Sul",
-    "divisao": "Série B",
-    "fundacao": 1913,
-    "titulosEstaduais": 1,
-    "titulosNacionais": 2,
+    "id": "america-mg",
+    "nome": "América-MG",
+    "estado": "MG",
+    "regiao": "Sudeste",
+    "divisao": "Série C",
+    "fundacao": 1912,
+    "titulosEstaduais": 16,
+    "titulosNacionais": 3,
     "titulosInternacionais": 0,
     "cores": [
       "Verde",
+      "Preto",
       "Branco"
     ]
   },
   {
-    "id": "juventus",
-    "nome": "Juventus",
-    "estado": "SP",
+    "id": "athletic",
+    "nome": "Athletic",
+    "estado": "MG",
     "regiao": "Sudeste",
-    "divisao": "Sem divisão",
-    "fundacao": 1924,
-    "titulosEstaduais": 3,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Grená",
-      "Branco"
-    ]
-  },
-  {
-    "id": "lagarto",
-    "nome": "Lagarto",
-    "estado": "SE",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 2009,
+    "divisao": "Série B",
+    "fundacao": 1909,
     "titulosEstaduais": 0,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "atletico-mg",
+    "nome": "Atlético-MG",
+    "estado": "MG",
+    "regiao": "Sudeste",
+    "divisao": "Série A",
+    "fundacao": 1908,
+    "titulosEstaduais": 50,
+    "titulosNacionais": 8,
+    "titulosInternacionais": 4,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "cruzeiro",
+    "nome": "Cruzeiro",
+    "estado": "MG",
+    "regiao": "Sudeste",
+    "divisao": "Série A",
+    "fundacao": 1921,
+    "titulosEstaduais": 39,
+    "titulosNacionais": 12,
+    "titulosInternacionais": 7,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "pouso-alegre",
+    "nome": "Pouso Alegre",
+    "estado": "MG",
+    "regiao": "Sudeste",
+    "divisao": "Série D",
+    "fundacao": 1913,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Preto"
+    ]
+  },
+  {
+    "id": "tombense",
+    "nome": "Tombense",
+    "estado": "MG",
+    "regiao": "Sudeste",
+    "divisao": "Série D",
+    "fundacao": 1914,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "uberlandia",
+    "nome": "Uberlândia",
+    "estado": "MG",
+    "regiao": "Sudeste",
+    "divisao": "Série C",
+    "fundacao": 1922,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
       "Verde",
       "Branco"
     ]
   },
   {
-    "id": "londrina",
-    "nome": "Londrina",
-    "estado": "PR",
-    "regiao": "Sul",
-    "divisao": "Série B",
-    "fundacao": 1956,
-    "titulosEstaduais": 8,
-    "titulosNacionais": 1,
+    "id": "operario-ms",
+    "nome": "Operário-MS",
+    "estado": "MS",
+    "regiao": "Centro-Oeste",
+    "divisao": "Série D",
+    "fundacao": 1938,
+    "titulosEstaduais": 15,
+    "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
-      "Azul",
+      "Preto",
       "Branco"
+    ]
+  },
+  {
+    "id": "cuiaba",
+    "nome": "Cuiabá",
+    "estado": "MT",
+    "regiao": "Centro-Oeste",
+    "divisao": "Série B",
+    "fundacao": 2001,
+    "titulosEstaduais": 13,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Verde",
+      "Amarelo"
     ]
   },
   {
@@ -1176,17 +765,507 @@
     ]
   },
   {
-    "id": "macapa",
-    "nome": "Macapá",
-    "estado": "AP",
-    "regiao": "Norte",
+    "id": "mixto",
+    "nome": "Mixto",
+    "estado": "MT",
+    "regiao": "Centro-Oeste",
+    "divisao": "Série D",
+    "fundacao": 1934,
+    "titulosEstaduais": 24,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "operario-mt",
+    "nome": "Operário-MT",
+    "estado": "MT",
+    "regiao": "Centro-Oeste",
     "divisao": "Sem divisão",
-    "fundacao": 1944,
-    "titulosEstaduais": 18,
+    "fundacao": 1949,
+    "titulosEstaduais": 12,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Verde",
+      "Branco"
+    ]
+  },
+  {
+    "id": "aguia-de-maraba",
+    "nome": "Águia de Marabá",
+    "estado": "PA",
+    "regiao": "Norte",
+    "divisao": "Série D",
+    "fundacao": 1982,
+    "titulosEstaduais": 1,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Branco",
+      "Vermelho",
+      "Azul"
+    ]
+  },
+  {
+    "id": "paysandu",
+    "nome": "Paysandu",
+    "estado": "PA",
+    "regiao": "Norte",
+    "divisao": "Série C",
+    "fundacao": 1914,
+    "titulosEstaduais": 51,
+    "titulosNacionais": 3,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "remo",
+    "nome": "Remo",
+    "estado": "PA",
+    "regiao": "Norte",
+    "divisao": "Série B",
+    "fundacao": 1905,
+    "titulosEstaduais": 48,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "tuna-luso",
+    "nome": "Tuna Luso",
+    "estado": "PA",
+    "regiao": "Norte",
+    "divisao": "Série D",
+    "fundacao": 1903,
+    "titulosEstaduais": 10,
+    "titulosNacionais": 2,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Verde",
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "botafogo-pb",
+    "nome": "Botafogo-PB",
+    "estado": "PB",
+    "regiao": "Nordeste",
+    "divisao": "Série C",
+    "fundacao": 1931,
+    "titulosEstaduais": 31,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "campinense",
+    "nome": "Campinense",
+    "estado": "PB",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1915,
+    "titulosEstaduais": 22,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Preto"
+    ]
+  },
+  {
+    "id": "sousa",
+    "nome": "Sousa",
+    "estado": "PB",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1991,
+    "titulosEstaduais": 4,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Verde",
+      "Branco"
+    ]
+  },
+  {
+    "id": "treze",
+    "nome": "Treze",
+    "estado": "PB",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1925,
+    "titulosEstaduais": 17,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "central",
+    "nome": "Central",
+    "estado": "PE",
+    "regiao": "Nordeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1919,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "nautico",
+    "nome": "Náutico",
+    "estado": "PE",
+    "regiao": "Nordeste",
+    "divisao": "Série B",
+    "fundacao": 1901,
+    "titulosEstaduais": 24,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "retro",
+    "nome": "Retrô",
+    "estado": "PE",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 2016,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Amarelo"
+    ]
+  },
+  {
+    "id": "santa-cruz",
+    "nome": "Santa Cruz",
+    "estado": "PE",
+    "regiao": "Nordeste",
+    "divisao": "Série B",
+    "fundacao": 1914,
+    "titulosEstaduais": 29,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "sport",
+    "nome": "Sport",
+    "estado": "PE",
+    "regiao": "Nordeste",
+    "divisao": "Série B",
+    "fundacao": 1905,
+    "titulosEstaduais": 46,
+    "titulosNacionais": 3,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Preto"
+    ]
+  },
+  {
+    "id": "altos",
+    "nome": "Altos",
+    "estado": "PI",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 2013,
+    "titulosEstaduais": 4,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Verde",
+      "Branco"
+    ]
+  },
+  {
+    "id": "flamengo-pi",
+    "nome": "Flamengo-PI",
+    "estado": "PI",
+    "regiao": "Nordeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1937,
+    "titulosEstaduais": 17,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Preto"
+    ]
+  },
+  {
+    "id": "piaui",
+    "nome": "Piauí",
+    "estado": "PI",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1948,
+    "titulosEstaduais": 7,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "river-pi",
+    "nome": "River-PI",
+    "estado": "PI",
+    "regiao": "Nordeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1946,
+    "titulosEstaduais": 32,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco",
+      "Vermelho"
+    ]
+  },
+  {
+    "id": "athletico-pr",
+    "nome": "Athletico-PR",
+    "estado": "PR",
+    "regiao": "Sul",
+    "divisao": "Série A",
+    "fundacao": 1924,
+    "titulosEstaduais": 28,
+    "titulosNacionais": 3,
+    "titulosInternacionais": 3,
+    "cores": [
+      "Vermelho",
+      "Preto"
+    ]
+  },
+  {
+    "id": "cascavel",
+    "nome": "Cascavel",
+    "estado": "PR",
+    "regiao": "Sul",
+    "divisao": "Série D",
+    "fundacao": 2008,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Amarelo",
+      "Preto"
+    ]
+  },
+  {
+    "id": "cianorte",
+    "nome": "Cianorte",
+    "estado": "PR",
+    "regiao": "Sul",
+    "divisao": "Série D",
+    "fundacao": 2002,
+    "titulosEstaduais": 0,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
       "Azul",
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "coritiba",
+    "nome": "Coritiba",
+    "estado": "PR",
+    "regiao": "Sul",
+    "divisao": "Série A",
+    "fundacao": 1909,
+    "titulosEstaduais": 39,
+    "titulosNacionais": 4,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Verde",
+      "Branco"
+    ]
+  },
+  {
+    "id": "londrina",
+    "nome": "Londrina",
+    "estado": "PR",
+    "regiao": "Sul",
+    "divisao": "Série C",
+    "fundacao": 1956,
+    "titulosEstaduais": 5,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "maringa",
+    "nome": "Maringá",
+    "estado": "PR",
+    "regiao": "Sul",
+    "divisao": "Série B",
+    "fundacao": 2010,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Verde",
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "operario-pr",
+    "nome": "Operário-PR",
+    "estado": "PR",
+    "regiao": "Sul",
+    "divisao": "Série B",
+    "fundacao": 1912,
+    "titulosEstaduais": 3,
+    "titulosNacionais": 2,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "parana",
+    "nome": "Paraná",
+    "estado": "PR",
+    "regiao": "Sul",
+    "divisao": "Sem divisão",
+    "fundacao": 1989,
+    "titulosEstaduais": 7,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "paranavai",
+    "nome": "Paranavaí",
+    "estado": "PR",
+    "regiao": "Sul",
+    "divisao": "Sem divisão",
+    "fundacao": 1946,
+    "titulosEstaduais": 1,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "america-rj",
+    "nome": "América-RJ",
+    "estado": "RJ",
+    "regiao": "Sudeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1904,
+    "titulosEstaduais": 7,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "bangu",
+    "nome": "Bangu",
+    "estado": "RJ",
+    "regiao": "Sudeste",
+    "divisao": "Série D",
+    "fundacao": 1904,
+    "titulosEstaduais": 2,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "botafogo",
+    "nome": "Botafogo",
+    "estado": "RJ",
+    "regiao": "Sudeste",
+    "divisao": "Série B",
+    "fundacao": 1904,
+    "titulosEstaduais": 21,
+    "titulosNacionais": 5,
+    "titulosInternacionais": 2,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "flamengo",
+    "nome": "Flamengo",
+    "estado": "RJ",
+    "regiao": "Sudeste",
+    "divisao": "Série A",
+    "fundacao": 1895,
+    "titulosEstaduais": 40,
+    "titulosNacionais": 19,
+    "titulosInternacionais": 8,
+    "cores": [
+      "Vermelho",
+      "Preto"
+    ]
+  },
+  {
+    "id": "fluminense",
+    "nome": "Fluminense",
+    "estado": "RJ",
+    "regiao": "Sudeste",
+    "divisao": "Série A",
+    "fundacao": 1902,
+    "titulosEstaduais": 33,
+    "titulosNacionais": 6,
+    "titulosInternacionais": 3,
+    "cores": [
+      "Grená",
+      "Verde",
       "Branco"
     ]
   },
@@ -1207,51 +1286,399 @@
     ]
   },
   {
-    "id": "manauara",
-    "nome": "Manauara",
-    "estado": "AM",
-    "regiao": "Norte",
+    "id": "nova-iguacu",
+    "nome": "Nova Iguaçu",
+    "estado": "RJ",
+    "regiao": "Sudeste",
     "divisao": "Série D",
-    "fundacao": 2020,
-    "titulosEstaduais": 1,
+    "fundacao": 1990,
+    "titulosEstaduais": 0,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
       "Laranja",
-      "Preto",
-      "Branco"
+      "Azul"
     ]
   },
   {
-    "id": "manaus",
-    "nome": "Manaus",
-    "estado": "AM",
-    "regiao": "Norte",
+    "id": "portuguesa-rj",
+    "nome": "Portuguesa-RJ",
+    "estado": "RJ",
+    "regiao": "Sudeste",
     "divisao": "Série D",
-    "fundacao": 2013,
-    "titulosEstaduais": 7,
+    "fundacao": 1924,
+    "titulosEstaduais": 0,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
-      "Verde",
+      "Vermelho",
+      "Verde"
+    ]
+  },
+  {
+    "id": "vasco-da-gama",
+    "nome": "Vasco da Gama",
+    "estado": "RJ",
+    "regiao": "Sudeste",
+    "divisao": "Série A",
+    "fundacao": 1898,
+    "titulosEstaduais": 24,
+    "titulosNacionais": 6,
+    "titulosInternacionais": 4,
+    "cores": [
       "Preto",
       "Branco"
     ]
   },
   {
-    "id": "maranhao",
-    "nome": "Maranhão",
-    "estado": "MA",
+    "id": "volta-redonda",
+    "nome": "Volta Redonda",
+    "estado": "RJ",
+    "regiao": "Sudeste",
+    "divisao": "Série C",
+    "fundacao": 1976,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 2,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Amarelo",
+      "Preto"
+    ]
+  },
+  {
+    "id": "abc",
+    "nome": "ABC",
+    "estado": "RN",
     "regiao": "Nordeste",
     "divisao": "Série C",
-    "fundacao": 1932,
-    "titulosEstaduais": 18,
+    "fundacao": 1915,
+    "titulosEstaduais": 57,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "america-rn",
+    "nome": "América-RN",
+    "estado": "RN",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1915,
+    "titulosEstaduais": 38,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "ji-parana",
+    "nome": "Ji-Paraná",
+    "estado": "RO",
+    "regiao": "Norte",
+    "divisao": "Sem divisão",
+    "fundacao": 1991,
+    "titulosEstaduais": 9,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "porto-velho",
+    "nome": "Porto Velho",
+    "estado": "RO",
+    "regiao": "Norte",
+    "divisao": "Série D",
+    "fundacao": 2018,
+    "titulosEstaduais": 5,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
       "Vermelho",
       "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "bare",
+    "nome": "Baré",
+    "estado": "RR",
+    "regiao": "Norte",
+    "divisao": "Série D",
+    "fundacao": 1946,
+    "titulosEstaduais": 28,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "sao-raimundo",
+    "nome": "São Raimundo",
+    "estado": "RR",
+    "regiao": "Norte",
+    "divisao": "Sem divisão",
+    "fundacao": 1963,
+    "titulosEstaduais": 14,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "caxias",
+    "nome": "Caxias",
+    "estado": "RS",
+    "regiao": "Sul",
+    "divisao": "Série C",
+    "fundacao": 1935,
+    "titulosEstaduais": 1,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Grená",
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "ge-brasil",
+    "nome": "GE Brasil",
+    "estado": "RS",
+    "regiao": "Sul",
+    "divisao": "Série D",
+    "fundacao": 1911,
+    "titulosEstaduais": 2,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
       "Preto"
+    ]
+  },
+  {
+    "id": "gremio",
+    "nome": "Grêmio",
+    "estado": "RS",
+    "regiao": "Sul",
+    "divisao": "Série A",
+    "fundacao": 1903,
+    "titulosEstaduais": 44,
+    "titulosNacionais": 9,
+    "titulosInternacionais": 6,
+    "cores": [
+      "Azul",
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "guarany-de-bage",
+    "nome": "Guarany de Bagé",
+    "estado": "RS",
+    "regiao": "Sul",
+    "divisao": "Série D",
+    "fundacao": 1907,
+    "titulosEstaduais": 2,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "internacional",
+    "nome": "Internacional",
+    "estado": "RS",
+    "regiao": "Sul",
+    "divisao": "Série B",
+    "fundacao": 1909,
+    "titulosEstaduais": 46,
+    "titulosNacionais": 5,
+    "titulosInternacionais": 7,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "juventude",
+    "nome": "Juventude",
+    "estado": "RS",
+    "regiao": "Sul",
+    "divisao": "Série A",
+    "fundacao": 1913,
+    "titulosEstaduais": 1,
+    "titulosNacionais": 2,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Verde",
+      "Branco"
+    ]
+  },
+  {
+    "id": "pelotas",
+    "nome": "Pelotas",
+    "estado": "RS",
+    "regiao": "Sul",
+    "divisao": "Sem divisão",
+    "fundacao": 1908,
+    "titulosEstaduais": 1,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Amarelo"
+    ]
+  },
+  {
+    "id": "sao-jose-rs",
+    "nome": "São José-RS",
+    "estado": "RS",
+    "regiao": "Sul",
+    "divisao": "Série D",
+    "fundacao": 1913,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "ypiranga",
+    "nome": "Ypiranga",
+    "estado": "RS",
+    "regiao": "Sul",
+    "divisao": "Série C",
+    "fundacao": 1924,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Verde",
+      "Amarelo"
+    ]
+  },
+  {
+    "id": "avai",
+    "nome": "Avaí",
+    "estado": "SC",
+    "regiao": "Sul",
+    "divisao": "Série C",
+    "fundacao": 1923,
+    "titulosEstaduais": 19,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "barra",
+    "nome": "Barra",
+    "estado": "SC",
+    "regiao": "Sul",
+    "divisao": "Série C",
+    "fundacao": 2013,
+    "titulosEstaduais": 1,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "brusque",
+    "nome": "Brusque",
+    "estado": "SC",
+    "regiao": "Sul",
+    "divisao": "Série C",
+    "fundacao": 1987,
+    "titulosEstaduais": 2,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Amarelo",
+      "Vermelho",
+      "Verde"
+    ]
+  },
+  {
+    "id": "chapecoense",
+    "nome": "Chapecoense",
+    "estado": "SC",
+    "regiao": "Sul",
+    "divisao": "Série B",
+    "fundacao": 1973,
+    "titulosEstaduais": 7,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 1,
+    "cores": [
+      "Verde",
+      "Branco"
+    ]
+  },
+  {
+    "id": "criciuma",
+    "nome": "Criciúma",
+    "estado": "SC",
+    "regiao": "Sul",
+    "divisao": "Série B",
+    "fundacao": 1947,
+    "titulosEstaduais": 12,
+    "titulosNacionais": 3,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Amarelo",
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "figueirense",
+    "nome": "Figueirense",
+    "estado": "SC",
+    "regiao": "Sul",
+    "divisao": "Série C",
+    "fundacao": 1921,
+    "titulosEstaduais": 18,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "joinville",
+    "nome": "Joinville",
+    "estado": "SC",
+    "regiao": "Sul",
+    "divisao": "Série D",
+    "fundacao": 1976,
+    "titulosEstaduais": 12,
+    "titulosNacionais": 2,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Preto",
+      "Branco",
+      "Vermelho"
     ]
   },
   {
@@ -1261,7 +1688,7 @@
     "regiao": "Sul",
     "divisao": "Série D",
     "fundacao": 1919,
-    "titulosEstaduais": 4,
+    "titulosEstaduais": 1,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
@@ -1270,18 +1697,184 @@
     ]
   },
   {
-    "id": "maringa",
-    "nome": "Maringá",
-    "estado": "PR",
-    "regiao": "Sul",
-    "divisao": "Série C",
-    "fundacao": 2010,
-    "titulosEstaduais": 3,
+    "id": "confianca",
+    "nome": "Confiança",
+    "estado": "SE",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1936,
+    "titulosEstaduais": 23,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "itabaiana",
+    "nome": "Itabaiana",
+    "estado": "SE",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1938,
+    "titulosEstaduais": 11,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "lagarto",
+    "nome": "Lagarto",
+    "estado": "SE",
+    "regiao": "Nordeste",
+    "divisao": "Sem divisão",
+    "fundacao": 2009,
+    "titulosEstaduais": 0,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
       "Verde",
+      "Branco"
+    ]
+  },
+  {
+    "id": "sergipe",
+    "nome": "Sergipe",
+    "estado": "SE",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1909,
+    "titulosEstaduais": 37,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco"
+    ]
+  },
+  {
+    "id": "agua-santa",
+    "nome": "Água Santa",
+    "estado": "SP",
+    "regiao": "Sudeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1981,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Branco"
+    ]
+  },
+  {
+    "id": "botafogo-sp",
+    "nome": "Botafogo-SP",
+    "estado": "SP",
+    "regiao": "Sudeste",
+    "divisao": "Série B",
+    "fundacao": 1918,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Branco",
+      "Preto"
+    ]
+  },
+  {
+    "id": "corinthians",
+    "nome": "Corinthians",
+    "estado": "SP",
+    "regiao": "Sudeste",
+    "divisao": "Série A",
+    "fundacao": 1910,
+    "titulosEstaduais": 31,
+    "titulosNacionais": 14,
+    "titulosInternacionais": 4,
+    "cores": [
+      "Branco",
+      "Preto"
+    ]
+  },
+  {
+    "id": "ferroviaria",
+    "nome": "Ferroviária",
+    "estado": "SP",
+    "regiao": "Sudeste",
+    "divisao": "Série B",
+    "fundacao": 1950,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Grená",
+      "Branco"
+    ]
+  },
+  {
+    "id": "guarani",
+    "nome": "Guarani",
+    "estado": "SP",
+    "regiao": "Sudeste",
+    "divisao": "Série C",
+    "fundacao": 1911,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 2,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Verde",
+      "Branco"
+    ]
+  },
+  {
+    "id": "inter-de-limeira",
+    "nome": "Inter de Limeira",
+    "estado": "SP",
+    "regiao": "Sudeste",
+    "divisao": "Série B",
+    "fundacao": 1913,
+    "titulosEstaduais": 1,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
       "Preto",
+      "Branco"
+    ]
+  },
+  {
+    "id": "ituano",
+    "nome": "Ituano",
+    "estado": "SP",
+    "regiao": "Sudeste",
+    "divisao": "Série C",
+    "fundacao": 1947,
+    "titulosEstaduais": 2,
+    "titulosNacionais": 2,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Vermelho",
+      "Preto"
+    ]
+  },
+  {
+    "id": "juventus",
+    "nome": "Juventus",
+    "estado": "SP",
+    "regiao": "Sudeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1924,
+    "titulosEstaduais": 1,
+    "titulosNacionais": 1,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Grená",
       "Branco"
     ]
   },
@@ -1292,7 +1885,7 @@
     "regiao": "Sudeste",
     "divisao": "Série A",
     "fundacao": 1925,
-    "titulosEstaduais": 1,
+    "titulosEstaduais": 0,
     "titulosNacionais": 2,
     "titulosInternacionais": 0,
     "cores": [
@@ -1301,154 +1894,18 @@
     ]
   },
   {
-    "id": "mixto",
-    "nome": "Mixto",
-    "estado": "MT",
-    "regiao": "Centro-Oeste",
-    "divisao": "Série D",
-    "fundacao": 1934,
-    "titulosEstaduais": 26,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "moto-club",
-    "nome": "Moto Club",
-    "estado": "MA",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1937,
-    "titulosEstaduais": 28,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Preto"
-    ]
-  },
-  {
-    "id": "nacional-am",
-    "nome": "Nacional-AM",
-    "estado": "AM",
-    "regiao": "Norte",
-    "divisao": "Série D",
-    "fundacao": 1913,
-    "titulosEstaduais": 45,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "nautico",
-    "nome": "Náutico",
-    "estado": "PE",
-    "regiao": "Nordeste",
-    "divisao": "Série B",
-    "fundacao": 1901,
-    "titulosEstaduais": 24,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "noroeste",
-    "nome": "Noroeste",
-    "estado": "SP",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1910,
-    "titulosEstaduais": 5,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "nova-iguacu",
-    "nome": "Nova Iguaçu",
-    "estado": "RJ",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1990,
-    "titulosEstaduais": 3,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Laranja",
-      "Azul"
-    ]
-  },
-  {
     "id": "novorizontino",
     "nome": "Novorizontino",
     "estado": "SP",
     "regiao": "Sudeste",
-    "divisao": "Série B",
+    "divisao": "Série A",
     "fundacao": 2010,
-    "titulosEstaduais": 1,
-    "titulosNacionais": 0,
+    "titulosEstaduais": 0,
+    "titulosNacionais": 1,
     "titulosInternacionais": 0,
     "cores": [
       "Amarelo",
       "Preto"
-    ]
-  },
-  {
-    "id": "operario-ms",
-    "nome": "Operário-MS",
-    "estado": "MS",
-    "regiao": "Centro-Oeste",
-    "divisao": "Série D",
-    "fundacao": 1938,
-    "titulosEstaduais": 19,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "operario-mt",
-    "nome": "Operário-MT",
-    "estado": "MT",
-    "regiao": "Centro-Oeste",
-    "divisao": "Série D",
-    "fundacao": 1949,
-    "titulosEstaduais": 12,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
-    "id": "operario-pr",
-    "nome": "Operário-PR",
-    "estado": "PR",
-    "regiao": "Sul",
-    "divisao": "Série B",
-    "fundacao": 1912,
-    "titulosEstaduais": 6,
-    "titulosNacionais": 2,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
     ]
   },
   {
@@ -1458,7 +1915,7 @@
     "regiao": "Sudeste",
     "divisao": "Sem divisão",
     "fundacao": 1921,
-    "titulosEstaduais": 3,
+    "titulosEstaduais": 0,
     "titulosNacionais": 1,
     "titulosInternacionais": 0,
     "cores": [
@@ -1482,44 +1939,13 @@
     ]
   },
   {
-    "id": "parana",
-    "nome": "Paraná",
-    "estado": "PR",
-    "regiao": "Sul",
-    "divisao": "Sem divisão",
-    "fundacao": 1989,
-    "titulosEstaduais": 9,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "paranavai",
-    "nome": "Paranavaí",
-    "estado": "PR",
-    "regiao": "Sul",
-    "divisao": "Sem divisão",
-    "fundacao": 1946,
-    "titulosEstaduais": 6,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
     "id": "paulista",
     "nome": "Paulista",
     "estado": "SP",
     "regiao": "Sudeste",
     "divisao": "Sem divisão",
     "fundacao": 1909,
-    "titulosEstaduais": 2,
+    "titulosEstaduais": 0,
     "titulosNacionais": 2,
     "titulosInternacionais": 0,
     "cores": [
@@ -1529,79 +1955,17 @@
     ]
   },
   {
-    "id": "paysandu",
-    "nome": "Paysandu",
-    "estado": "PA",
-    "regiao": "Norte",
-    "divisao": "Série C",
-    "fundacao": 1914,
-    "titulosEstaduais": 51,
-    "titulosNacionais": 3,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "pelotas",
-    "nome": "Pelotas",
-    "estado": "RS",
-    "regiao": "Sul",
-    "divisao": "Sem divisão",
-    "fundacao": 1908,
-    "titulosEstaduais": 3,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Amarelo"
-    ]
-  },
-  {
-    "id": "piaui",
-    "nome": "Piauí",
-    "estado": "PI",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1948,
-    "titulosEstaduais": 9,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
     "id": "ponte-preta",
     "nome": "Ponte Preta",
     "estado": "SP",
     "regiao": "Sudeste",
-    "divisao": "Série B",
+    "divisao": "Série C",
     "fundacao": 1900,
-    "titulosEstaduais": 2,
+    "titulosEstaduais": 0,
     "titulosNacionais": 1,
     "titulosInternacionais": 0,
     "cores": [
       "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "porto-velho",
-    "nome": "Porto Velho",
-    "estado": "RO",
-    "regiao": "Norte",
-    "divisao": "Série D",
-    "fundacao": 2018,
-    "titulosEstaduais": 5,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Azul",
       "Branco"
     ]
   },
@@ -1612,58 +1976,12 @@
     "regiao": "Sudeste",
     "divisao": "Série D",
     "fundacao": 1920,
-    "titulosEstaduais": 6,
+    "titulosEstaduais": 3,
     "titulosNacionais": 1,
     "titulosInternacionais": 0,
     "cores": [
       "Vermelho",
       "Verde"
-    ]
-  },
-  {
-    "id": "portuguesa-rj",
-    "nome": "Portuguesa-RJ",
-    "estado": "RJ",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1924,
-    "titulosEstaduais": 3,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Verde"
-    ]
-  },
-  {
-    "id": "pouso-alegre",
-    "nome": "Pouso Alegre",
-    "estado": "MG",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1913,
-    "titulosEstaduais": 2,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Preto"
-    ]
-  },
-  {
-    "id": "primavera",
-    "nome": "Primavera",
-    "estado": "SP",
-    "regiao": "Sudeste",
-    "divisao": "Sem divisão",
-    "fundacao": 1927,
-    "titulosEstaduais": 0,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Preto",
-      "Branco"
     ]
   },
   {
@@ -1673,7 +1991,7 @@
     "regiao": "Sudeste",
     "divisao": "Série A",
     "fundacao": 1928,
-    "titulosEstaduais": 3,
+    "titulosEstaduais": 1,
     "titulosNacionais": 3,
     "titulosInternacionais": 0,
     "cores": [
@@ -1683,121 +2001,13 @@
     ]
   },
   {
-    "id": "remo",
-    "nome": "Remo",
-    "estado": "PA",
-    "regiao": "Norte",
-    "divisao": "Série A",
-    "fundacao": 1905,
-    "titulosEstaduais": 48,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "retro",
-    "nome": "Retrô",
-    "estado": "PE",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 2016,
-    "titulosEstaduais": 0,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Amarelo"
-    ]
-  },
-  {
-    "id": "rio-branco-ac",
-    "nome": "Rio Branco-AC",
-    "estado": "AC",
-    "regiao": "Norte",
-    "divisao": "Sem divisão",
-    "fundacao": 1919,
-    "titulosEstaduais": 49,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "rio-branco-es",
-    "nome": "Rio Branco-ES",
-    "estado": "ES",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1913,
-    "titulosEstaduais": 41,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "river-pi",
-    "nome": "River-PI",
-    "estado": "PI",
-    "regiao": "Nordeste",
-    "divisao": "Sem divisão",
-    "fundacao": 1946,
-    "titulosEstaduais": 32,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco",
-      "Vermelho"
-    ]
-  },
-  {
-    "id": "sampaio-correa",
-    "nome": "Sampaio Corrêa",
-    "estado": "MA",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1923,
-    "titulosEstaduais": 37,
-    "titulosNacionais": 3,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Amarelo",
-      "Verde"
-    ]
-  },
-  {
-    "id": "santa-cruz",
-    "nome": "Santa Cruz",
-    "estado": "PE",
-    "regiao": "Nordeste",
-    "divisao": "Série C",
-    "fundacao": 1914,
-    "titulosEstaduais": 29,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
     "id": "santo-andre",
     "nome": "Santo André",
     "estado": "SP",
     "regiao": "Sudeste",
     "divisao": "Sem divisão",
     "fundacao": 1967,
-    "titulosEstaduais": 5,
+    "titulosEstaduais": 0,
     "titulosNacionais": 1,
     "titulosInternacionais": 0,
     "cores": [
@@ -1827,7 +2037,7 @@
     "regiao": "Sudeste",
     "divisao": "Série B",
     "fundacao": 2004,
-    "titulosEstaduais": 2,
+    "titulosEstaduais": 0,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
@@ -1842,22 +2052,7 @@
     "regiao": "Sudeste",
     "divisao": "Sem divisão",
     "fundacao": 1989,
-    "titulosEstaduais": 5,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "sao-jose-rs",
-    "nome": "São José-RS",
-    "estado": "RS",
-    "regiao": "Sul",
-    "divisao": "Série D",
-    "fundacao": 1913,
-    "titulosEstaduais": 2,
+    "titulosEstaduais": 1,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
@@ -1870,9 +2065,9 @@
     "nome": "São José-SP",
     "estado": "SP",
     "regiao": "Sudeste",
-    "divisao": "Sem divisão",
+    "divisao": "Série D",
     "fundacao": 1933,
-    "titulosEstaduais": 3,
+    "titulosEstaduais": 0,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
@@ -1898,245 +2093,18 @@
     ]
   },
   {
-    "id": "sao-raimundo",
-    "nome": "São Raimundo",
-    "estado": "RR",
-    "regiao": "Norte",
-    "divisao": "Série D",
-    "fundacao": 1963,
-    "titulosEstaduais": 14,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "sergipe",
-    "nome": "Sergipe",
-    "estado": "SE",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1909,
-    "titulosEstaduais": 37,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "sousa",
-    "nome": "Sousa",
-    "estado": "PB",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1991,
-    "titulosEstaduais": 5,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
-    "id": "sport",
-    "nome": "Sport",
-    "estado": "PE",
-    "regiao": "Nordeste",
-    "divisao": "Série B",
-    "fundacao": 1905,
-    "titulosEstaduais": 46,
-    "titulosNacionais": 3,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Preto"
-    ]
-  },
-  {
-    "id": "tocantinopolis",
-    "nome": "Tocantinópolis",
-    "estado": "TO",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1989,
-    "titulosEstaduais": 8,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
-    "id": "tombense",
-    "nome": "Tombense",
-    "estado": "MG",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1914,
-    "titulosEstaduais": 3,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "treze",
-    "nome": "Treze",
-    "estado": "PB",
-    "regiao": "Nordeste",
-    "divisao": "Série D",
-    "fundacao": 1925,
-    "titulosEstaduais": 17,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "tuna-luso",
-    "nome": "Tuna Luso",
-    "estado": "PA",
-    "regiao": "Norte",
-    "divisao": "Série D",
-    "fundacao": 1903,
-    "titulosEstaduais": 12,
-    "titulosNacionais": 2,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Verde",
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "uberlandia",
-    "nome": "Uberlândia",
-    "estado": "MG",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1922,
-    "titulosEstaduais": 3,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
     "id": "uniao-sao-joao",
     "nome": "União São João",
     "estado": "SP",
     "regiao": "Sudeste",
     "divisao": "Sem divisão",
     "fundacao": 1981,
-    "titulosEstaduais": 1,
+    "titulosEstaduais": 0,
     "titulosNacionais": 2,
     "titulosInternacionais": 0,
     "cores": [
       "Verde",
       "Branco"
-    ]
-  },
-  {
-    "id": "vasco-da-gama",
-    "nome": "Vasco da Gama",
-    "estado": "RJ",
-    "regiao": "Sudeste",
-    "divisao": "Série A",
-    "fundacao": 1898,
-    "titulosEstaduais": 24,
-    "titulosNacionais": 6,
-    "titulosInternacionais": 4,
-    "cores": [
-      "Preto",
-      "Branco"
-    ]
-  },
-  {
-    "id": "velo-clube",
-    "nome": "Velo Clube",
-    "estado": "SP",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1910,
-    "titulosEstaduais": 2,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Verde",
-      "Branco"
-    ]
-  },
-  {
-    "id": "vila-nova",
-    "nome": "Vila Nova",
-    "estado": "GO",
-    "regiao": "Centro-Oeste",
-    "divisao": "Série B",
-    "fundacao": 1943,
-    "titulosEstaduais": 17,
-    "titulosNacionais": 3,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Branco"
-    ]
-  },
-  {
-    "id": "vitoria",
-    "nome": "Vitória",
-    "estado": "BA",
-    "regiao": "Nordeste",
-    "divisao": "Série A",
-    "fundacao": 1899,
-    "titulosEstaduais": 29,
-    "titulosNacionais": 1,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Vermelho",
-      "Preto"
-    ]
-  },
-  {
-    "id": "vitoria-es",
-    "nome": "Vitória-ES",
-    "estado": "ES",
-    "regiao": "Sudeste",
-    "divisao": "Série D",
-    "fundacao": 1912,
-    "titulosEstaduais": 10,
-    "titulosNacionais": 0,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Azul",
-      "Branco"
-    ]
-  },
-  {
-    "id": "volta-redonda",
-    "nome": "Volta Redonda",
-    "estado": "RJ",
-    "regiao": "Sudeste",
-    "divisao": "Série C",
-    "fundacao": 1976,
-    "titulosEstaduais": 4,
-    "titulosNacionais": 2,
-    "titulosInternacionais": 0,
-    "cores": [
-      "Amarelo",
-      "Preto"
     ]
   },
   {
@@ -2146,7 +2114,7 @@
     "regiao": "Sudeste",
     "divisao": "Série D",
     "fundacao": 1913,
-    "titulosEstaduais": 5,
+    "titulosEstaduais": 0,
     "titulosNacionais": 1,
     "titulosInternacionais": 0,
     "cores": [
@@ -2155,18 +2123,34 @@
     ]
   },
   {
-    "id": "ypiranga",
-    "nome": "Ypiranga",
-    "estado": "RS",
-    "regiao": "Sul",
-    "divisao": "Série C",
-    "fundacao": 1924,
-    "titulosEstaduais": 4,
+    "id": "palmas",
+    "nome": "Palmas",
+    "estado": "TO",
+    "regiao": "Nordeste",
+    "divisao": "Sem divisão",
+    "fundacao": 1997,
+    "titulosEstaduais": 8,
+    "titulosNacionais": 0,
+    "titulosInternacionais": 0,
+    "cores": [
+      "Azul",
+      "Amarelo",
+      "Branco"
+    ]
+  },
+  {
+    "id": "tocantinopolis",
+    "nome": "Tocantinópolis",
+    "estado": "TO",
+    "regiao": "Nordeste",
+    "divisao": "Série D",
+    "fundacao": 1989,
+    "titulosEstaduais": 7,
     "titulosNacionais": 0,
     "titulosInternacionais": 0,
     "cores": [
       "Verde",
-      "Amarelo"
+      "Branco"
     ]
   }
 ]
